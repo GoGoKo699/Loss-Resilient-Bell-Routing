@@ -1,0 +1,15 @@
+# Bell routing after the hub leaves
+
+> On a family of n-user stars with a fixed number of helpers, Θ(√n) hub bits are necessary and sufficient for stabilizer projector protocols to connect any surviving pair after a fixed number of losses.
+
+Start with [the physical question and operating limits](README.md). Use the following sources in order for the model, proof and scope.
+
+1. [One request on a damaged star](science/star.md)
+2. [Commuting grids over an even field](science/grids.md)
+3. [Surviving arbitrary flagged losses](science/proof.md)
+
+- [Study the argument](learning/README.md) through the source bridge and 30 milestones.
+- [Check attribution](references/RELATED_WORK.md) for inherited techniques and the distinction from earlier work.
+- [Reproduce finite cases](verification/check.py) with the command in README.md. The program tests the five grids for one loss over the eight-element field, checks every slope relation and counts forbidden grids for sample erasures. It also exhausts local anticommutation on a small square including shared rows and columns.
+
+Reproduction instructions — verification/README.md
